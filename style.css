@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;700;800&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #292929;
+  padding-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  border: 2px solid #ed1c24;
+  color: #ed1c24;
+  padding: 8px 13px;
+  font-size: 25px;
+  font-weight: 900;
+}
+
+.brand h2 {
+  letter-spacing: 3px;
+}
+
+.brand small {
+  color: #888;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.version {
+  color: #ed1c24;
+  font-size: 10px;
+}
+
+.container {
+  max-width: 650px;
+  margin: 65px auto 40px;
+}
+
+.eyebrow {
+  color: #ed1c24;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(55px, 12vw, 85px);
+  line-height: .95;
+  margin: 25px 0;
+}
+
+h1 span {
+  color: #ed1c24;
+}
+
+.intro {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 30px;
+}
+
+.panel {
+  background: #121212;
+  border: 1px solid #333;
+  padding: 25px;
+  border-radius: 5px;
+}
+
+.panel h3 {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+.muted {
+  color: #777;
+  font-size: 11px;
+  margin: 10px 0 25px;
+}
+
+label {
+  display: block;
+  font-size: 10px;
+  color: #aaa;
+  margin: 15px 0 9px;
+}
+
+select, input {
+  width: 100%;
+  padding: 15px;
+  background: #080808;
+  color: white;
+  border: 1px solid #383838;
+  border-radius: 3px;
+  outline: none;
+}
+
+select:focus, input:focus {
+  border-color: #ed1c24;
+}
+
+button {
+  width: 100%;
+  padding: 17px;
+  margin-top: 22px;
+  background: #ed1c24;
+  border: none;
+  color: white;
+  font-weight: 800;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff3038;
+  box-shadow: 0 0 20px #ed1c2455;
+}
+
+.notice {
+  margin-top: 25px;
+  padding: 18px;
+  border: 1px solid #452326;
+  background: #160d0e;
+}
+
+.notice strong {
+  color: #ed1c24;
+  font-size: 11px;
+}
+
+.notice p {
+  color: #aaa;
+  font-size: 11px;
+  line-height: 1.8;
+  margin-top: 10px;
+}
+
+.result {
+  margin-top: 20px;
+  padding: 15px;
+  background: #1b1011;
+  border: 1px solid #ed1c24;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.result[hidden] {
+  display: none;
+}
+
+footer {
+  text-align: center;
+  color: #666;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 25px 0;
+}
+
+@media(max-width: 480px) {
+  .container {
+    margin-top: 45px;
+  }
+
+  .panel {
+    padding: 18px;
+  }
+}
