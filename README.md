@@ -1,0 +1,2 @@
+# KRONOS-WHATSAPP-BAN-CHECKER
+KRØNŌS 👻 solos ban check
