@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>KRØNŌS | WhatsApp Ban Checker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="logo">K</span>
+    <div>
+      <h2>KRØNŌS</h2>
+      <small>STATUS INTELLIGENCE</small>
+    </div>
+  </div>
+  <span class="version">V1.0</span>
+</header>
+
+<main class="container">
+  <div class="eyebrow">● ACCOUNT STATUS PORTAL</div>
+
+  <h1>WHATSAPP<br><span>STATUS</span><br>CHECKER</h1>
+
+  <p class="intro">Enter a phone number to begin a status review.</p>
+
+  <section class="panel">
+    <h3>NUMBER LOOKUP</h3>
+    <p class="muted">Use the full international phone number.</p>
+
+    <form id="checker">
+      <label for="country">COUNTRY CODE</label>
+      <select id="country">
+        <option value="234">Nigeria (+234)</option>
+        <option value="1">USA (+1)</option>
+        <option value="44">UK (+44)</option>
+        <option value="233">Ghana (+233)</option>
+        <option value="254">Kenya (+254)</option>
+        <option value="27">South Africa (+27)</option>
+      </select>
+
+      <label for="phone">PHONE NUMBER</label>
+      <input id="phone" type="tel" placeholder="8012345678" required>
+
+      <button type="submit">CHECK STATUS ↗</button>
+    </form>
+
+    <div id="result" class="result" hidden></div>
+  </section>
+
+  <section class="notice">
+    <strong>IMPORTANT NOTICE</strong>
+    <p>WhatsApp does not provide a public service for checking whether arbitrary numbers are banned. This tool validates number format only and cannot confirm account restrictions.</p>
+  </section>
+</main>
+
+<footer>KRØNŌS © 2026 — ALL RIGHTS RESERVED</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
